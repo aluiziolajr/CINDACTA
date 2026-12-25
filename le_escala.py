@@ -1,6 +1,7 @@
-from gettext import find
-from numpy.ma import size
-import pdfplumber
+try:
+    import pdfplumber  # pyright: ignore[reportMissingImports]
+except ImportError as exc:
+    raise ImportError("A biblioteca 'pdfplumber' não está instalada. Execute: pip install pdfplumber") from exc
 from datetime import datetime, timedelta
 
 def limpa_tabelas(tabela):
