@@ -1,0 +1,139 @@
+ESCALA CUMPRIDA DE NOVEMBRO DE 2026
+ESCALANTE: RAFAEL ANTÔNIO DE MELO Cap Esp CTA
+CHEFE DO ORGÃO: ALUÍZIO LEITE ARAGÃO JÚNIOR Cap Esp CTA
+CHEFE DA DIVISÃO DE OPERAÇÕES: BRUNO OLIMPIO DE MORAIS STRAFACCI Ten Cel Av
+HT/FUNÇÃO: CHEQ / Operador (OPE)
+
+COMPARAÇÃO ENTRE ESCALA DE SERVIÇO E RELATÓRIO DE ETAPAS - SGPO
+
+SIGLA	INÍCIO	FIM		DURAÇÃO
+D+1		00:00	06:35	6 h 45 min
+M		08:00	18:00	10 h 0 min
+N		18:00	08:00	14 h 0 min
+X		08:00	08:00	24 h 0 min
+
+
+LEGENDA   OPERADORES      DIAS E TURNOS TRABALHADOS      1X   5X   10X   TOTAL ETAPAS   
+----------------------------------------------------------------------------------------
+A001      CP ALUIZIO      Não trabalhou                  0    0    0     0              
+M001      CP DE MELO      2(X) 10(X) 26(X)               0    0    3     30             
+M002      CP MELISSA      1(X) 24(X)                     0    0    2     20             
+M003      CP SILVAN       5(X) 7(X) 14(X) 17(X) 19(X)    0    0    5     50             
+M004      1T JOHANNES     9(X) 12(X) 22(X)               0    0    3     30             
+M005      1T NIVALCI      16(X) 25(X) 29(X)              0    0    3     30             
+M006      1T JAMILLE      11(X) 13(X)                    0    0    2     20             
+M007      1T R ALMEIDA    6(X) 8(X) 20(X)                0    0    3     30             
+M008      1T FRANK        4(X) 27(X) 30(X)               0    0    3     30             
+M009      1T CAMILA       3(X)                           0    0    1     10             
+M010      1T COELHO       15(X) 18(X)                    0    0    2     20             
+M011      1T FELICIANO    28(X)                          0    0    1     10             
+M012      2T ALESSANDRO   21(X) 23(X)                    0    0    2     20             
+M013      MJ ADÃO         Não trabalhou                  0    0    0     0              
+ESCALA CUMPRIDA DE NOVEMBRO DE 2026
+ESCALANTE: RENAN WILLIAM CAVALCANTE DE ANDRADE 2S QSS BCT
+CHEFE DO ORGÃO: JAMILLE GOMES SUCHORSKI 1º Ten Esp CTA
+CHEFE DA DIVISÃO DE OPERAÇÕES: BRUNO OLIMPIO DE MORAIS STRAFACCI Ten Cel QOAV
+HT/FUNÇÃO: ACC VGL / Operador (OPE)
+
+COMPARAÇÃO ENTRE ESCALA DE SERVIÇO E RELATÓRIO DE ETAPAS - SGPO
+
+SIGLA	INÍCIO	FIM		DURAÇÃO
+D+1		00:00	06:35	6 h 45 min
+M		06:30	14:15	7 h 45 min
+RM		06:30	12:30	6 h 0 min
+RM1		07:00	12:30	5 h 30 min
+RM2		08:30	14:15	5 h 45 min
+SAM		06:30	12:30	6 h 0 min
+M+		06:30	14:45	8 h 15 min
+T		14:00	23:15	9 h 15 min
+RT		14:00	20:30	6 h 30 min
+RT2		16:30	23:15	6 h 45 min
+RTE		14:00	22:15	8 h 15 min
+SAT		14:00	21:30	7 h 30 min
+P		23:00	06:45	7 h 45 min
+P1		23:00	04:30	5 h 30 min
+SAP		23:00	05:00	6 h 0 min
+P+		23:00	07:15	8 h 15 min
+MT		07:00	16:00	9 h 0 min
+
+
+LEGENDA   OPERADORES             DIAS E TURNOS TRABALHADOS                                                                                                                                      1X   5X   10X   TOTAL ETAPAS   
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+A001      SO ALBERTINI           9(M) 12(M) 13(M) 17(M) 18(M) 19(M) 20(M) 23(M) 28(RM)                                                                                                          9    0    0     9              
+A002      1S ROCHA               1(RM) 3(RM1) (P) 4(D+1) 12(RM1) 21(M) 23(P) 25(RM1) 28(M) 29(SAT) 30(M)                                                                                        10   0    0     10             
+A003      2S RAQUEL FERREIRA     4(RM2) 5(RM2) 9(RM2) 11(RM2) 12(RM2) 15(SAP) 17(RTE) 23(RM2) 24(M) 27(RM2)                                                                                     9    1    0     14             
+A004      2S RAYSA               30(RM2)                                                                                                                                                        1    0    0     1              
+A005      2S MELISSA VARELA      Não trabalhou                                                                                                                                                  0    0    0     0              
+A006      2S JANAÍNA             3(M) (P) 4(D+1) 5(P) 8(RM) (SAP) 9(D+1) 10(RM) (P) 11(D+1) 12(P) 15(RM) (P) 16(D+1) 18(M) 20(RM) (P) 21(D+1) 29(M) 30(RM) (P) 1(D+1)                           16   0    0     16             
+A007      3S BRENDA ARIEL        2(M) (P) 3(D+1) 14(RTE) 15(T) 17(MT) 18(RTE) 19(MT) 21(M) 30(P)                                                                                                4    5    0     29             
+A008      3S VITÓRIA SALGADO     1(RM) (P) 2(D+1) 3(RTE) 5(M) (P) 6(D+1) 7(RM1) (P) 8(D+1) 9(RM1) 12(M) 14(RM) (P) 15(D+1)                                                                      10   1    0     15             
+A009      3S VICTORIA SOUZA      3(T) 5(RT) 6(P) 8(RM2) (P) 9(D+1) 11(RTE) 12(RTE) 13(RT) 14(RM2) (P) 15(D+1) 17(RT2) 18(RTE) 19(T) 21(RM) (P) 22(D+1) 23(P) 25(T) 27(P) 29(RM2) (P) 30(D+1)    14   6    0     44             
+A010      3S JÚLIA               7(SAT) 8(T) 9(RM2) (P) 10(D+1) 14(M) (P) 15(D+1) 16(T) 19(RT) 20(P) 23(MT) 24(T) 25(RTE) 26(M) (P) 27(D+1) 28(RM2) 30(RT2)                                     11   5    0     36             
+A011      3S GUILHERME ARAUJO    1(T) 2(RT) 3(M) 4(RTE) 7(RT) 14(T) 15(RT) 16(M) (P) 17(D+1) 19(M) (P) 20(D+1)                                                                                  8    3    0     23             
+A012      3S JOÃO ALVES          1(RTE) 3(RTE) 4(T) 5(P) 9(MT) 10(M) 11(M) (P) 12(D+1) 14(T) 15(RTE) 17(RM) (P) 18(D+1) 20(RTE) 21(SAT) 22(RT) 24(T) 25(RT) 27(RT) 28(T) 29(RTE)                10   10   0     60             
+A013      3S JULIANA SOUSA       7(RTE) 8(M) 9(M) (P) 10(D+1) 11(T) 17(T) 19(RT) 21(RT2) 22(RT2) 23(RTE) 25(RTE) 26(MT) 27(T) 28(T) 29(T)                                                       6    9    0     51             
+A014      3S HARIANE             2(T) 3(T) 5(RTE) 6(M) (P) 7(D+1) 28(RM1) 29(RTE)                                                                                                               3    4    0     23             
+A015      3S ESTHER MUSSURI      1(T) 3(RT) 4(T) 5(T) 6(RTE) 7(RM2) (P) 8(D+1) 10(RM2) (P) 11(D+1) 17(P) 19(RTE) 23(RT) 25(MT) 26(M) (P) 27(D+1) 28(T) 29(T) 30(RTE)                            9    9    0     54             
+A016      3S JAYNE               1(T) 2(T) 3(T) 5(P) 7(P) 11(RM) 12(M) 14(RTE) 15(RM2) 16(P) 18(T) 20(RM2) (P) 21(D+1)                                                                          8    5    0     33             
+A017      3S LIDIA               2(M) (P) 3(D+1) 4(RT) 5(M) 9(T) 11(MT) 12(M) 13(RM2) (P) 14(D+1) 15(T) 16(RT) 20(RM2) (SAP) 21(D+1) 22(RM2) 24(RTE) 25(T) 27(RTE) 28(RM2) (P) 29(D+1)          13   6    0     43             
+A018      3S B. ARAÚJO           2(M) 3(T) 5(RM) 7(P) 10(MT) 11(T) 13(T) 14(T) 15(RM2) 16(M) (P) 17(D+1) 19(M) 20(T) 23(P) 25(RM2) (P) 26(D+1) 27(T) 29(T) 30(RT)                               11   8    0     51             
+A019      3S THALES              12(RTE) 13(RM2) 14(M) 15(RTE) 16(M) 22(T) 23(RT) 24(RM) (P) 25(D+1) 26(RTE) 29(RM) (P) 30(D+1)                                                                 8    4    0     28             
+A020      3S GOMES               1(M) 2(RT) 3(RM2) (P) 4(D+1) 6(M) 7(M) 8(M) (P) 9(D+1) 11(RT) 12(P) 14(RM2) (P) 15(D+1) 19(P) 21(RTE) 22(T) 23(RM2) (P) 24(D+1) 26(MT) 27(M) (P) 28(D+1)       17   3    0     32             
+A021      2S VITOR SILVEIRA      2(T) 3(P) 10(RTE) 11(RM2) 15(SAM) 17(RM2) 19(T) 23(RTE) 24(RM2) 29(M)                                                                                          6    4    0     26             
+B001      SO ALEXANDRE           2(M) 5(RTE) 12(RM) 14(SAM) 19(T) 25(T)                                                                                                                         3    3    0     18             
+B002      1S GLEUBER             4(P) 10(RM2) 16(RM2) 30(P)                                                                                                                                     4    0    0     4              
+B003      2S LEILA               Não trabalhou                                                                                                                                                  0    0    0     0              
+B004      2S FERNANDA            26(RT) 30(RM2)                                                                                                                                                 2    0    0     2              
+B005      2S RANNA               9(T) 18(RM2)                                                                                                                                                   1    1    0     6              
+B006      3S HUGO LANNES         2(RM1) 4(T) 5(RTE) 6(T) 8(T) 9(P) 11(T) 12(P) 16(MT) 17(M) (P) 18(D+1)                                                                                         5    6    0     35             
+B007      3S CIRO ANDRADE        3(M) 4(T) 5(P) 7(RM2) (SAP) 8(D+1) 10(T) 11(RTE) 12(T) 13(P) 21(RM1) 22(T) 23(T) 25(RM2) (P) 26(D+1) 27(RM2) (P) 28(D+1) 30(T)                                 10   7    0     45             
+B008      3S IVANA               1(RM2) (P) 2(D+1) 4(RTE) 5(RT) 6(RM) 8(T) 10(RM) (P) 11(D+1) 12(T) 14(RT2) 15(RTE) 16(T) 18(RM2) (P) 19(D+1) 20(RT) 21(RT)                                     11   5    0     36             
+B009      3S ORLEIZA             1(RTE) 2(RTE) 15(RT) 16(RTE) 17(RM2) (P) 18(D+1) 20(T) 21(RM2) (P) 22(D+1) 23(T) 25(P) 27(RM1) (P) 28(D+1) 29(RTE) 30(T)                                       8    7    0     43             
+B010      3S VINICIUS            1(M) (P) 2(D+1) 4(MT) 5(M) 6(RT) 7(M) (P) 8(D+1) 10(M) 11(P) 18(RTE) 21(RTE) 22(M) (P) 23(D+1) 25(T) 26(RTE) 28(RT) 29(RM2) (P) 30(D+1)                        13   5    0     38             
+B011      3S YASMIN              8(M) (P) 9(D+1) 11(M) 12(P) 17(P)                                                                                                                              5    0    0     5              
+B012      3S BOUERI              1(SAM) 2(M) (P) 3(D+1) 5(MT) 7(M) 9(T) 10(RTE) 13(RM) (P) 14(D+1) 15(T) 16(RM2) (P) 17(D+1) 19(MT) 20(M) 21(T) 22(RTE) 23(RM) (P) 24(D+1) 30(P)                12   7    0     47             
+B013      3S MARIA RABELO        1(RT) 2(RTE) 3(P) 6(RTE) 7(SAM) 8(M) 9(RTE) 10(RT) 11(RM) 17(RTE) 18(MT) 19(T) 20(RTE) 24(P) 26(T) 29(M) 30(T)                                                 8    9    0     53             
+B014      3S KETHELIN            4(M) 5(MT) 6(RM2) (P) 7(D+1) 8(RT) 10(MT) 11(T) 12(RT) 14(M) (P) 15(D+1) 16(RM1) 17(M) 19(RT) 20(RM1) (P) 21(D+1) 30(MT)                                       12   4    0     32             
+B015      3S MARINHO             1(T) 2(T) 4(M) (P) 5(D+1) 7(RTE) 8(RM2) 9(P) 11(T) 13(RM) (P) 14(D+1) 22(M) (P) 23(D+1) 24(T) 26(T) 27(RTE) 28(SAP)                                            9    7    0     44             
+B016      3S VÍTOR HUGO          1(RM2) (P) 2(D+1) 4(P) 6(T) 7(RT) 8(M) (P) 9(D+1) 11(MT) 12(RTE) 13(RTE) 17(T) 18(T) 19(T) 21(M) 22(M) (P) 23(D+1) 25(M) 26(RM2) (P) 27(D+1) 28(P)             13   7    0     48             
+B017      2S GANDRA              1(RTE) 2(RTE) 4(RM2) (P) 5(D+1) 6(T) 7(T) 8(RTE) 10(P) 12(T) 13(T) 15(T) 16(RTE) 17(RT) 18(RT) 21(P1) 23(M) 24(RTE) 25(RT) 27(M) 29(RT)                        10   10   0     60             
+B018      3S ERICK AMORIM        1(M) (P) 2(D+1) 3(RTE) 5(T) 6(RM2) 9(T) 10(T) 11(RTE) 12(T) 14(M) 15(M) (P) 16(D+1) 19(RM2) (P) 20(D+1) 22(RM) 23(RTE) 24(RM2) (P) 25(D+1) 26(RTE) 30(MT)      11   9    0     56             
+B019      3S ISABELA ALVES       7(T) 8(RTE) 9(MT) 11(P) 14(M) (SAP) 15(D+1) 17(M) 18(MT) 19(P) 23(M) 24(MT) 25(M) (P) 26(D+1) 28(M) (P) 29(D+1) 30(T)                                          10   6    0     40             
+B020      2S RAYRA PAIVA         5(RM) 30(M)                                                                                                                                                    2    0    0     2              
+C001      2S TIAGO RIBEIRO       19(M) 23(RM) 26(RM) 30(RM) (P) 1(D+1)                                                                                                                          5    0    0     5              
+C002      2S NICOLY              Não trabalhou                                                                                                                                                  0    0    0     0              
+C003      2S MATTHEUS AQUINO     2(T) 3(RTE) 4(RTE) 5(P) 8(RTE) 9(RTE) 10(M) 12(P) 21(P) 23(RTE) 24(T) 26(RTE) 27(M) 28(RM) 29(RTE) 30(RTE)                                                     6    10   0     56             
+C004      3S MATHEUS             1(RM2) (P) 2(D+1) 3(T) 4(T) 6(T) 7(RM2) 8(RM) 9(T) 10(T) 13(T) 14(RTE) 15(M) (P) 16(D+1) 20(RTE) 22(RM2) (P) 23(D+1) 24(RTE) 27(T)                             8    10   0     58             
+C005      3S BIANCA              18(T) 20(RT2) 21(RM2) (P) 22(D+1) 23(RM2) (P) 24(D+1) 26(T) 27(RM2) 28(M) (P) 29(D+1)                                                                          8    2    0     18             
+C006      3S EMERSON             3(MT) 4(T) 5(T) 6(T) 7(RTE) 8(SAT) 10(M) (P) 11(D+1) 12(T) 16(T) 17(P) 20(M) 22(RM1) (P) 23(D+1) 25(RM1) (P) 26(D+1) 27(RT) 28(RTE) 29(T) 30(RTE)              10   10   0     60             
+C007      3S AUGUSTO             1(SAT) 3(MT) 4(RM) (P) 5(D+1) 6(RTE) 7(T) 8(RTE) 10(P) 12(RTE) 13(RM2) (P) 14(D+1) 18(T) 19(RM2) (P) 20(D+1) 22(M) 23(MT) 24(M) (P) 25(D+1) 27(M) 29(T)        12   8    0     52             
+C008      3S EVELLIN             2(M) 3(RM2) 6(RT) 7(M) 8(SAM) 10(M) 11(P) 13(RT) 15(RT) 16(RT) 17(M) 19(RTE) 20(T) 21(RT) 22(RT) 24(RTE) 25(RT) 27(P)                                          15   3    0     30             
+C009      3S MARCIO GABRIEL      Não trabalhou                                                                                                                                                  0    0    0     0              
+C010      3S CARDOSO             1(M) 2(RT) 4(M) 6(M) (SAP) 7(D+1) 8(T) 9(RTE) 11(P) 17(RT) 18(M) 20(RM2) (P) 21(D+1) 22(RT) 26(M) (P) 27(D+1) 28(RM2) (P) 29(D+1)                              15   2    0     25             
+C011      3S ANA CLARA           1(RTE) 2(RM2) (P) 3(D+1) 9(RM2) (P) 10(D+1) 12(MT) 13(SAT) 14(RT) 15(M) (P) 16(D+1) 18(P) 20(RTE) 21(P) 28(RT) 29(M) (P) 30(D+1)                               13   3    0     28             
+C012      2S JESSICA COSTA       11(RM2) 13(M) 14(RM) 16(P) 19(P) 28(RT) 29(SAP)                                                                                                                7    0    0     7              
+C013      3S ANDREY              2(P) 4(MT) 6(M) (P) 7(D+1) 9(RTE) 12(MT) 13(T) 14(T) 15(SAT) 16(RTE) 17(T) 20(RM) (P) 21(D+1) 22(T) 24(MT) 26(T) 27(RM2) (P) 28(D+1) 29(RM1)                   9    10   0     59             
+C014      3S ALINE HELENA        1(M) (SAP) 2(D+1) 4(M) 5(RT) 6(RM) (P) 7(D+1) 15(M) 16(M) 17(M) 19(M) 20(M) 24(RM) (P) 25(D+1) 26(T) 28(T) 29(RM2)                                             14   2    0     24             
+C015      3S BALTAR              8(P) 11(M) (P) 12(D+1) 13(P) 15(RM1) (P) 16(D+1) 18(RTE) 19(RTE) 21(T) 22(RTE) 23(T) 25(RTE) 26(RM2) (P) 27(D+1) 28(RM2) (P) 29(D+1)                           10   6    0     40             
+C016      3S CARNIER             15(RM2) (P) 16(D+1) 17(T) 18(T) 20(RT) 21(M) 22(M) (P) 23(D+1) 24(T) 26(RM2) (P) 27(D+1) 28(RTE) 29(SAM) (P) 30(D+1)                                           10   4    0     30             
+C017      3S CAYQUE              1(T) 2(RM2) (P) 3(D+1) 5(T) 6(RM2) (P) 7(D+1) 28(SAM)                                                                                                          5    2    0     15             
+C018      3S FIARES              13(T) 14(SAT) 15(RM2) 17(RTE) 18(RM1) (P) 19(D+1) 21(RTE) 22(RTE) 24(RM2) 25(M) (P) 26(D+1) 27(RTE) 30(M)                                                      8    5    0     33             
+C019      2S GUSTAVO             19(RM) (P) 20(D+1) 27(RM)                                                                                                                                      3    0    0     3              
+G008      3S SANTOS              3(M) (P) 4(D+1) 6(M) 7(T) 8(T) 9(P) 12(RT) 13(M) (SAP) 14(D+1) 16(MT) 17(MT) 18(P) 23(T) 24(P) 27(T) 28(RT) 29(M) (P) 30(D+1)                                  12   6    0     42             
+G009      3S RIBAMAR             2(P) 4(P) 7(RM) (P) 8(D+1) 10(T) 11(RTE) 13(RTE) 14(RM1) (P) 15(D+1) 16(T) 18(P) 21(RT) 22(M) 27(RT2) 28(SAT) 29(RT) 30(M) (P) 1(D+1)                          14   4    0     34             
+G010      3S LUANA MOTA          7(RT2) 8(RM2) (P) 9(D+1) 10(T) 12(M) (P) 13(D+1) 14(T) 15(T) 16(P)                                                                                             6    3    0     21             
+M003      1S NATÁLIA FERNANDES   Não trabalhou                                                                                                                                                  0    0    0     0              
+M006      1S ARIANNE             9(M) 24(M) 25(M) 26(M)                                                                                                                                         4    0    0     4              
+M007      1S LISA CASTRO         2(RM2) 5(M) 13(M) 18(M)                                                                                                                                        4    0    0     4              
+M008      2S ALINE FELIX         10(RTE) 13(RTE)                                                                                                                                                0    2    0     10             
+M009      1S FILHO               Não trabalhou                                                                                                                                                  0    0    0     0              
+M011      2S THAIS SOUZA         5(M) 9(M) 26(M)                                                                                                                                                3    0    0     3              
+M012      2S KAMILLA SOARES      10(RT)                                                                                                                                                         1    0    0     1              
+M013      2S MANHÃES             Não trabalhou                                                                                                                                                  0    0    0     0              
+M014      3S MÜLLER              5(RT2) 16(T) 18(RM) 25(MT)                                                                                                                                     2    2    0     12             
+M016      1S FORTE               9(RT)                                                                                                                                                          1    0    0     1              
+M017      1S ANDREZZA COSTA      7(M)                                                                                                                                                           1    0    0     1              
+M020      2S CAVALCANTE          3(M)                                                                                                                                                           1    0    0     1              
+M021      1S LORENA              4(M) 13(M)                                                                                                                                                     2    0    0     2              
+M022      3S DO VALE             16(M) 30(RT)                                                                                                                                                   2    0    0     2              
+M023      1S ARARUNA             Não trabalhou                                                                                                                                                  0    0    0     0              

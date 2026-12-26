@@ -171,20 +171,36 @@ def etapas_alimentacao(lista_operadores, lista_turnos):
                             etapa_5x += 1
                         else:
                             etapa_10x += 1
-        etapas_operador.append(f"{etapa_1x} -> 1X, {etapa_5x} -> 5X, {etapa_10x} -> 10X")
+        etapas_operador.append(int(etapa_1x))
+        etapas_operador.append(int(etapa_5x))
+        etapas_operador.append(int(etapa_10x))
                     
         etapas.append(etapas_operador)
     return etapas
 
 tabela_unica = []
 
+config_tabela = {
+    "vertical_strategy": "lines",
+    "horizontal_strategy": "lines",
+    "snap_tolerance": 8,          # Une linhas próximas que têm pequenas falhas
+    "join_tolerance": 8,          # Conecta segmentos verticais/horizontais quebrados
+    "intersection_tolerance": 8,  # Tolera cantos onde as linhas não se tocam perfeitamente
+}
+
 with pdfplumber.open("/run/media/aluizio/Dados/Programas/Python/Escala/Relatório da escala CHEQ.pdf") as pdf:
     # Lê a primeira página
     for pagina in pdf.pages:
-        tabelas = pagina.extract_tables() # Retorna [tabela_1, tabela_2, ...]
-    
+        tabelas = pagina.extract_tables(table_settings=config_tabela)
+
         for tabela in tabelas:
             tabela_unica.extend(tabela)
+
+    # for pagina in pdf.pages:
+    #     tabelas = pagina.extract_tables() # Retorna [tabela_1, tabela_2, ...]
+    
+    #     for tabela in tabelas:
+    #         tabela_unica.extend(tabela)
 
     # pagina_1 = pdf.pages[0]
     # tabelas = pagina_1.extract_tables()
@@ -220,6 +236,8 @@ with open("saida.txt", "w", encoding="utf-8") as arquivo:
         dados_operadores = operadores(tabela_unica)
         dados_etapas = etapas_alimentacao(dados_operadores, dados_turnos)
 
+        print(dados_etapas)
+
         # Imprime os turnos e durações no seguinte formato: "SIGLA - INÍCIO - FIM - DURAÇÃO"
         print("SIGLA\tINÍCIO\tFIM\t\tDURAÇÃO", file=arquivo)
         for turno in dados_turnos:
@@ -227,19 +245,20 @@ with open("saida.txt", "w", encoding="utf-8") as arquivo:
             print(f"{sigla}\t\t{inicio.strftime('%H:%M')}\t{fim.strftime('%H:%M')}\t{horas} h {minutos} min", file=arquivo)
         
         print("\n", file=arquivo)
-        saida = [['LEGENDA', 'OPERADORES', 'DIAS E TURNOS TRABALHADOS', 'ETAPAS']]
+        saida = [['LEGENDA', 'OPERADORES', 'DIAS E TURNOS TRABALHADOS', '1X', '5X', '10X', 'TOTAL ETAPAS']]
         for x in range(len(dados_operadores)):
             dias_trabalhados = ""
-            tipo_etapa = ""
-            if len(dados_etapas[x]) > 1:
-                tipo_etapa = dados_etapas[x][1]
-            else:
-                tipo_etapa = "Não trabalhou no mês."
+            # tipo_etapa = ""
+            # if len(dados_etapas[x]) > 1:
+            #     tipo_etapa = dados_etapas[x][1]
+            # else:
+            #     tipo_etapa = "Não trabalhou no mês."
+            total_etapas = dados_etapas[x][1]+dados_etapas[x][2]*5+dados_etapas[x][3]*10 #sum(item for item in dados_etapas[x] if isinstance(item, int))
             for y in range(2, len(dados_operadores[x])):
                 dias_trabalhados += f"{dados_operadores[x][y][0]}"
                 for w in range(1, len(dados_operadores[x][y])):
                     dias_trabalhados += f"({dados_operadores[x][y][w]}) "
-            saida.append([dados_operadores[x][0], dados_operadores[x][1], dias_trabalhados, tipo_etapa])
+            saida.append([dados_operadores[x][0], dados_operadores[x][1], dias_trabalhados, dados_etapas[x][1], dados_etapas[x][2], dados_etapas[x][3], total_etapas])
         # 1. Descobre a largura máxima de cada coluna (+3 espaços de folga)
         larguras = [max(len(str(item)) for item in coluna) + 3 for coluna in zip(*saida)]
 
@@ -251,6 +270,8 @@ with open("saida.txt", "w", encoding="utf-8") as arquivo:
             # Adiciona uma linha divisória logo abaixo do cabeçalho
             if i == 0:
                 print("-" * sum(larguras), file=arquivo)
+
+saida_CHEQ = [linha[:] for linha in saida]
         #print(f"{dados_operadores[x][0]}\t\t{dados_operadores[x][1]}\t\t\t{dias_trabalhados}\t\t{tipo_etapa}", file=arquivo)
 
 tabela_unica_RRJ = []
@@ -322,19 +343,20 @@ with open("saida.txt", "a", encoding="utf-8") as arquivo:
             print(f"{sigla}\t\t{inicio.strftime('%H:%M')}\t{fim.strftime('%H:%M')}\t{horas} h {minutos} min", file=arquivo)
         
         print("\n", file=arquivo)
-        saida = [['LEGENDA', 'OPERADORES', 'DIAS E TURNOS TRABALHADOS', 'ETAPAS']]
+        saida = [['LEGENDA', 'OPERADORES', 'DIAS E TURNOS TRABALHADOS', '1X', '5X', '10X', 'TOTAL ETAPAS']]
         for x in range(len(dados_operadores_RRJ)):
             dias_trabalhados = ""
-            tipo_etapa = ""
-            if len(dados_etapas_RRJ[x]) > 1:
-                tipo_etapa = dados_etapas_RRJ[x][1]
-            else:
-                tipo_etapa = "Não trabalhou no mês."
+            # tipo_etapa = ""
+            # if len(dados_etapas_RRJ[x]) > 1:
+            #     tipo_etapa = dados_etapas_RRJ[x][1]
+            # else:
+            #     tipo_etapa = "Não trabalhou no mês."
+            total_etapas_RRJ = dados_etapas_RRJ[x][1]+dados_etapas_RRJ[x][2]*5+dados_etapas_RRJ[x][3]*10 #sum(item for item in dados_etapas_RRJ[x] if isinstance(item, int))
             for y in range(2, len(dados_operadores_RRJ[x])):
                 dias_trabalhados += f"{dados_operadores_RRJ[x][y][0]}"
                 for w in range(1, len(dados_operadores_RRJ[x][y])):
                     dias_trabalhados += f"({dados_operadores_RRJ[x][y][w]}) "
-            saida.append([dados_operadores_RRJ[x][0], dados_operadores_RRJ[x][1], dias_trabalhados, tipo_etapa])
+            saida.append([dados_operadores_RRJ[x][0], dados_operadores_RRJ[x][1], dias_trabalhados, dados_etapas_RRJ[x][1], dados_etapas_RRJ[x][2], dados_etapas_RRJ[x][3], total_etapas_RRJ])
         # 1. Descobre a largura máxima de cada coluna (+3 espaços de folga)
         larguras = [max(len(str(item)) for item in coluna) + 3 for coluna in zip(*saida)]
 
@@ -348,7 +370,15 @@ with open("saida.txt", "a", encoding="utf-8") as arquivo:
                 print("-" * sum(larguras), file=arquivo)
         #print(f"{dados_operadores[x][0]}\t\t{dados_operadores[x][1]}\t\t\t{dias_trabalhados}\t\t{tipo_etapa}", file=arquivo)
 
+saida_RRJ = [linha[:] for linha in saida]
 
+salvar_xls(
+    "relatorio_etapas.xls",
+    [
+        ("CHEQ", saida_CHEQ),
+        ("RRJ", saida_RRJ),
+    ],
+)
 
 
 
