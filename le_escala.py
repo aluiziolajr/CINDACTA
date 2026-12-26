@@ -1,8 +1,26 @@
+import xlwt
 try:
     import pdfplumber  # pyright: ignore[reportMissingImports]
 except ImportError as exc:
     raise ImportError("A biblioteca 'pdfplumber' não está instalada. Execute: pip install pdfplumber") from exc
 from datetime import datetime, timedelta
+
+def salvar_xls(nome_arquivo, planilhas):
+    workbook = xlwt.Workbook()
+    estilo_cabecalho = xlwt.easyxf(
+        "font: bold on; pattern: pattern solid, fore_colour gray25;"
+    )
+
+    for nome_aba, linhas in planilhas:
+        sheet = workbook.add_sheet(nome_aba[:31])
+
+        for numero_linha, linha in enumerate(linhas):
+            for numero_coluna, valor in enumerate(linha):
+                valor = "" if valor is None else valor
+                estilo = estilo_cabecalho if numero_linha == 0 else xlwt.Style.default_style
+                sheet.write(numero_linha, numero_coluna, valor, estilo)
+
+    workbook.save(nome_arquivo)
 
 def limpa_tabelas(tabela):
     """
