@@ -77,22 +77,22 @@ N		18:00	08:00	14 h 0 min
 X		08:00	08:00	24 h 0 min
 
 
-LEGENDA   OPERADORES      DIAS E TURNOS TRABALHADOS      ETAPAS                       
---------------------------------------------------------------------------------------
-A001      CP ALUIZIO      Não trabalhou                  0 -> 1X, 0 -> 5X, 0 -> 10X   
-M001      CP DE MELO      2(X) 10(X) 26(X)               0 -> 1X, 0 -> 5X, 3 -> 10X   
-M002      CP MELISSA      1(X) 24(X)                     0 -> 1X, 0 -> 5X, 2 -> 10X   
-M003      CP SILVAN       5(X) 7(X) 14(X) 17(X) 19(X)    0 -> 1X, 0 -> 5X, 5 -> 10X   
-M004      1T JOHANNES     9(X) 12(X) 22(X)               0 -> 1X, 0 -> 5X, 3 -> 10X   
-M005      1T NIVALCI      16(X) 25(X) 29(X)              0 -> 1X, 0 -> 5X, 3 -> 10X   
-M006      1T JAMILLE      11(X) 13(X)                    0 -> 1X, 0 -> 5X, 2 -> 10X   
-M007      1T R ALMEIDA    6(X) 8(X) 20(X)                0 -> 1X, 0 -> 5X, 3 -> 10X   
-M008      1T FRANK        4(X) 27(X) 30(X)               0 -> 1X, 0 -> 5X, 3 -> 10X   
-M009      1T CAMILA       3(X)                           0 -> 1X, 0 -> 5X, 1 -> 10X   
-M010      1T COELHO       15(X) 18(X)                    0 -> 1X, 0 -> 5X, 2 -> 10X   
-M011      1T FELICIANO    28(X)                          0 -> 1X, 0 -> 5X, 1 -> 10X   
-M012      2T ALESSANDRO   21(X) 23(X)                    0 -> 1X, 0 -> 5X, 2 -> 10X   
-M013      MJ ADÃO         Não trabalhou                  0 -> 1X, 0 -> 5X, 0 -> 10X   
+LEGENDA   OPERADORES      DIAS E TURNOS TRABALHADOS      1X   5X   10X   TOTAL ETAPAS   
+----------------------------------------------------------------------------------------
+A001      CP ALUIZIO      Não trabalhou                  0    0    0     0              
+M001      CP DE MELO      2(X) 10(X) 26(X)               0    0    3     3              
+M002      CP MELISSA      1(X) 24(X)                     0    0    2     2              
+M003      CP SILVAN       5(X) 7(X) 14(X) 17(X) 19(X)    0    0    5     5              
+M004      1T JOHANNES     9(X) 12(X) 22(X)               0    0    3     3              
+M005      1T NIVALCI      16(X) 25(X) 29(X)              0    0    3     3              
+M006      1T JAMILLE      11(X) 13(X)                    0    0    2     2              
+M007      1T R ALMEIDA    6(X) 8(X) 20(X)                0    0    3     3              
+M008      1T FRANK        4(X) 27(X) 30(X)               0    0    3     3              
+M009      1T CAMILA       3(X)                           0    0    1     1              
+M010      1T COELHO       15(X) 18(X)                    0    0    2     2              
+M011      1T FELICIANO    28(X)                          0    0    1     1              
+M012      2T ALESSANDRO   21(X) 23(X)                    0    0    2     2              
+M013      MJ ADÃO         Não trabalhou                  0    0    0     0              
 ESCALA CUMPRIDA DE NOVEMBRO DE 2026
 ESCALANTE: RENAN WILLIAM CAVALCANTE DE ANDRADE 2S QSS BCT
 CHEFE DO ORGÃO: JAMILLE GOMES SUCHORSKI 1º Ten Esp CTA
