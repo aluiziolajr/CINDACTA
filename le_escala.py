@@ -28,12 +28,8 @@ def limpa_tabelas(tabela):
     Deixando-a somente com os células que contenham dados diferentes de None.
     """
 
-    for i in range(len(tabela)):
-        linha_limpa = []
-        for celula in tabela[i]:
-            if celula is not None:
-                linha_limpa.append(celula)
-        tabela[i] = linha_limpa
+    for i, linha in enumerate(tabela):
+        tabela[i] = [celula for celula in linha if celula is not None]
 
 
 def turnos(lista_turnos):
@@ -101,48 +97,51 @@ def operadores(tabela_operadores):
             if celula is not None and str(celula).strip() != '':
                 legenda_operadores.append(str(celula).strip().replace('\n', ' '))
 
-    # 3. Monta os dados de cada operador
-    for g in range(0, len(legenda_operadores) - 1, 2):
-        legenda = legenda_operadores[g]
-        nome_operador = legenda_operadores[g + 1]
+    # 3. Indexa as ocorrências em uma única passagem pelas células da escala.
+    # Antes, a tabela inteira era percorrida novamente para cada operador.
+    legendas = legenda_operadores[::2]
+    nomes = legenda_operadores[1::2]
+    legendas_validas = set(legendas)
+    ocorrencias = {legenda: [] for legenda in legendas}
+    cabecalho = tabela_operadores[6] if len(tabela_operadores) > 6 else []
+
+    for indice_linha in range(7, indice_legenda):
+        linha = tabela_operadores[indice_linha]
+        dia = str(linha[0]).strip().replace('\n', ' ') if linha else ""
+        turnos_do_dia = {}
+
+        for indice_coluna, celula in enumerate(linha[1:], start=1):
+            if indice_coluna >= len(cabecalho):
+                continue
+
+            cabecalho_turno = str(cabecalho[indice_coluna]).strip().split()
+            sigla_turno = cabecalho_turno[0] if cabecalho_turno else ""
+            if not sigla_turno or sigla_turno == "FOLGA":
+                continue
+
+            celula_escala = str(celula or "").replace("(", "").replace(")", "").split()
+            for legenda in set(celula_escala).intersection(legendas_validas):
+                turnos_do_dia.setdefault(legenda, []).append(sigla_turno)
+
+        for legenda, siglas in turnos_do_dia.items():
+            ocorrencias[legenda].append((indice_linha, [dia, *siglas]))
+
+    for legenda, nome_operador in zip(legendas, nomes):
         dados_operador = [legenda, nome_operador]
+        for indice_linha, dia_trabalho in ocorrencias[legenda]:
+            dados_operador.append(dia_trabalho)
 
-        # Percorre cada dia da escala (linhas 7 até antes de LEGENDA)
-        for j in range(7, indice_legenda):
-            dia = str(tabela_operadores[j][0]).strip().replace('\n', ' ')
-            dia_trabalho = [dia]  # Inicia a sublista daquele dia
+            # Se trabalhou 2 ou mais turnos no mesmo dia, acrescenta D+1.
+            if len(dia_trabalho) > 2:
+                if indice_linha + 1 < indice_legenda:
+                    dia_seguinte = str(tabela_operadores[indice_linha + 1][0]).strip().replace('\n', ' ')
+                else:
+                    dia_seguinte = '1'
+                dados_operador.append([dia_seguinte, 'D+1'])
 
-            # Verifica todas as colunas de turno daquele dia
-            for k in range(1, len(tabela_operadores[j])):
-                celula_escala = str(tabela_operadores[j][k] or "").replace("(", "").replace(")", "").split()
-                if legenda in celula_escala: #str(celula_escala).strip() == legenda:
-                    if k < len(tabela_operadores[6]):
-                        cabecalho_turno = str(tabela_operadores[6][k]).strip()
-                        if (cabecalho_turno.split()[0] if cabecalho_turno else "") != 'FOLGA':
-                            sigla_turno = cabecalho_turno.split()[0] if cabecalho_turno else ""
-                            dia_trabalho.append(sigla_turno)
-                    else:
-                        continue
-                    
-
-            # Só adiciona o dia ao operador se ele tiver trabalhado em pelo menos 1 turno
-            if len(dia_trabalho) > 1:
-                dados_operador.append(dia_trabalho)
-                
-                # Se trabalhou 2 ou mais turnos no mesmo dia (ex: ['05', 'M', 'N']),
-                # acrescenta o dia seguinte (linha j + 1)
-                if len(dia_trabalho) > 2:
-                    if j+1 < indice_legenda:
-                        dia_seguinte = str(tabela_operadores[j + 1][0]).strip().replace('\n', ' ')
-                        dados_operador.append([dia_seguinte, 'D+1'])
-                    else:
-                        # Caso seja o último dia do mês na tabela (não há linha j + 1)
-                        dados_operador.append(['1', 'D+1'])
-
+        if len(dados_operador) == 2:
+            dados_operador.append(["Não trabalhou"])
         resultado_operadores.append(dados_operador)
-        for h in range(len(resultado_operadores)):
-            if len(resultado_operadores[h]) == 2:
-                resultado_operadores[h] += [["Não trabalhou"]]
 
     return resultado_operadores
 
@@ -152,25 +151,25 @@ def etapas_alimentacao(lista_operadores, lista_turnos):
     com a duração deste turno, retorna qual o tipo de etapa que ele tem que receber pelo
     seu dia trabalhado (1X - turnos <= 8h, 5X - turnos > 8h e <= 24h ou 10X - turnos > 24h).
     """
+    duracao_por_turno = {turno[0]: turno[5] for turno in lista_turnos}
     etapas = []
-    for i in range(len(lista_operadores)):
+    for operador in lista_operadores:
         etapas_operador = []
         etapa_1x = 0
         etapa_5x = 0
         etapa_10x = 0
-        etapas_operador.append(lista_operadores[i][0])
-        for j in range(2, len(lista_operadores[i])):
-            for k in range(1, len(lista_operadores[i][j]), 2):
-                turno = lista_operadores[i][j][k]
-                for t in range(len(lista_turnos)):
-                    if turno == lista_turnos[t][0]:
-                        duracao_turno = lista_turnos[t][5]
-                        if duracao_turno <= 8*3600:
-                            etapa_1x += 1
-                        elif duracao_turno > 8*3600 and duracao_turno < 24*3600:
-                            etapa_5x += 1
-                        else:
-                            etapa_10x += 1
+        etapas_operador.append(operador[0])
+        for dia in operador[2:]:
+            for turno in dia[1::2]:
+                duracao_turno = duracao_por_turno.get(turno)
+                if duracao_turno is None:
+                    continue
+                if duracao_turno <= 8 * 3600:
+                    etapa_1x += 1
+                elif duracao_turno < 24 * 3600:
+                    etapa_5x += 1
+                else:
+                    etapa_10x += 1
         etapas_operador.append(int(etapa_1x))
         etapas_operador.append(int(etapa_5x))
         etapas_operador.append(int(etapa_10x))
